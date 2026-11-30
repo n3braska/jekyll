@@ -268,12 +268,7 @@ month:
           - time: 18:00
             title: Служба Божа
             occasion:
-              - Поминання померлих
-            isJesuitenKirche: false
-          - time: 19:00
-            title: Молебень
-            occasion:
-              - Зустріч «Матері в молитві»
+              - Св. апостола Андрія
             isJesuitenKirche: false
   de:
     announcement: "In der Kirche St. Barbara: Postgasse 8A. Beichtgelegenheit vor
