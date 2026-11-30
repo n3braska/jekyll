@@ -35,12 +35,12 @@ month:
       - d: 4
         event:
           - time: 09:00
-            title: Служба Божа Вистава до св. Миколая
+            title: Вистава до св. Миколая
             occasion:
               - св.влк. Варвари
             isJesuitenKirche: false
           - time: 17:00
-            title: Служба Божа Вистава до св. Миколая
+            title: Вистава до св. Миколая
             occasion: []
             isJesuitenKirche: false
       - d: 5
